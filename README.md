@@ -1,8 +1,10 @@
+
+
 # Obsidian + Claude Integration
 
 A comprehensive, **portable** integration between [Obsidian](https://obsidian.md) and [Claude Code](https://claude.ai/code) for AI-powered knowledge management and research using the PARA method.
 
-**31 commands • 27 agents • 19 AI skills • 4 hooks • 17 curated plugins • Full research workflow • MCP integration**
+**31 commands • 27 agents • 19 AI skills • 4 hooks • 16 curated plugins • Full research workflow • MCP integration**
 
 ---
 
@@ -1088,7 +1090,7 @@ pip install -r .claude/skills/requirements.txt
 Some packages require additional system-level tools:
 
 | Package | System Requirement | Install Instructions |
-|---------|-------------------|----------------------|
+|---------|-------------------|----------------|
 | `pytesseract` | Tesseract OCR | **Windows:** `choco install tesseract`<br>**macOS:** `brew install tesseract`<br>**Linux:** `apt install tesseract-ocr` |
 | `pdf2image` | Poppler | **Windows:** `choco install poppler`<br>**macOS:** `brew install poppler`<br>**Linux:** `apt install poppler-utils` |
 
